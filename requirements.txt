@@ -1,0 +1,7 @@
+langchain
+langchain-community
+langchain-ollama
+langgraph
+chromadb
+sentence-transformers
+python-dotenv
